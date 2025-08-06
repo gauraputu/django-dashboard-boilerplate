@@ -26,3 +26,7 @@ default:
 # Make migration files
 @make-migrate:
     uv run python -m manage makemigrations
+
+# Create super Admin
+@create-superadmin:
+    uv run python -m manage createsuperuser
